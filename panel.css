@@ -1,0 +1,27 @@
+#qe-floating-panel {
+    position: fixed;
+    top: 50px;
+    right: 50px;
+    width: 300px;
+    height: 350px;
+    background: #111;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 6px;
+    z-index: 9999999;
+    display: none;
+}
+
+#qe-floating-panel .header {
+    padding: 8px;
+    background: #333;
+    cursor: move;
+    font-weight: bold;
+}
+
+#qe-floating-panel .content {
+    padding: 10px;
+    font-size: 12px;
+    overflow: auto;
+    height: calc(100% - 40px);
+}

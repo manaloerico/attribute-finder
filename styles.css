@@ -1,0 +1,14 @@
+.qe-highlight {
+    outline: 2px solid #ff3333 !important;
+    background-color: rgba(255, 0, 0, 0.1);
+}
+
+.qe-tooltip {
+    position: fixed;
+    padding: 4px 6px;
+    background: #222;
+    color: #fff;
+    border-radius: 4px;
+    pointer-events: none;
+    z-index: 999999;
+}
